@@ -1,13 +1,13 @@
 {
  "source": "remax-deltaktima.gr",
- "updated": "2026-12-03T03:49:02+00:00",
+ "updated": "2026-12-04T05:14:03+00:00",
  "count": 33,
  "listings": [
   {
    "id": 82945,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-46-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα νεόδμητο διαμέρισμα στον 4ο όροφο συνολικής επιφάνειας 46 τ.μ.",
-   "date": "2026-12-02T21:22:56",
+   "date": "2026-12-03T21:24:09",
    "purpose": "rent",
    "types": [
     "apartments",
@@ -49,7 +49,7 @@
    "id": 82874,
    "url": "https://www.remax-deltaktima.gr/properties/office-89-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα επιπλωμένο γραφείο στον 3ο όροφο συνολικής επιφάνειας 89 τ.μ.",
-   "date": "2026-12-02T21:22:55",
+   "date": "2026-12-03T21:24:08",
    "purpose": "rent",
    "types": [
     "offices",
@@ -86,7 +86,7 @@
    "id": 81706,
    "url": "https://www.remax-deltaktima.gr/properties/house-80-sq-m-for-sale-3/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα μονοκατοικία συνολικής επιφάνειας 80 τ.μ.",
-   "date": "2026-12-02T21:22:51",
+   "date": "2026-12-03T21:24:03",
    "purpose": "sale",
    "types": [
     "housing",
@@ -129,72 +129,10 @@
    ]
   },
   {
-   "id": 81704,
-   "url": "https://www.remax-deltaktima.gr/properties/shop-93-sq-m-for-rent/",
-   "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα ισόγειο κατάστημα συνολικής επιφάνειας 93 τ.μ.",
-   "date": "2026-12-02T21:22:50",
-   "purpose": "rent",
-   "types": [
-    "commercial",
-    "stores"
-   ],
-   "code": "4368-9514",
-   "address": "Κέντρο, Λάρισα, Ν. Λάρισας, 41223",
-   "sqm": "93",
-   "year": "1998",
-   "floor": "Ισόγειο",
-   "bedrooms": "0",
-   "baths": "0",
-   "energy": "Γ",
-   "price": "500 €",
-   "agent": "ΤΕΑΜ Γκουγκούδης",
-   "description": "ΕΝΟΙΚΙΑΖΕΤΑΙ  κατά αποκλειστικότητα   ισόγειο κατάστημα  συνολικής επιφάνειας 93 τ.μ.",
-   "photos": [
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80827245.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80829303.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80821333.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80824331.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80826738.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80829108.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80824514.jpg"
-   ]
-  },
-  {
-   "id": 81684,
-   "url": "https://www.remax-deltaktima.gr/properties/apartment-20-sq-m-for-rent/",
-   "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα διαμέρισμα στον 5ο όροφο συνολικής επιφάνειας 20 τ.μ.",
-   "date": "2026-12-02T21:22:49",
-   "purpose": "rent",
-   "types": [
-    "apartments",
-    "housing"
-   ],
-   "code": "4368-9512",
-   "address": "Κέντρο, Λάρισα, Ν. Λάρισας, 41223",
-   "sqm": "20",
-   "year": "2005",
-   "floor": "5 ος",
-   "bedrooms": "1",
-   "baths": "1",
-   "energy": "Δ",
-   "price": "280 €",
-   "agent": "ΤΕΑΜ Γκουγκούδης",
-   "description": "ΕΝΟΙΚΙΑΖΕΤΑΙ  κατά αποκλειστικότητα   διαμέρισμα  στον 5ο όροφο συνολικής επιφάνειας 20 τ.μ.Αποτελείται από 1 υπνοδωμάτιο,  κουζίνα, μπάνιο.Είναι κατασκευασμένο το 2005 με ενεργειακή κλάση Δ  και διαθέτει θέρμανση ατομική – φυσικό αέριο, θέα σε αστικό τοπίο, κουφώματα συνθετικά, πατώματα από πλακάκι,  ντουλάπες, ανελκυστήρα, A/C, ηλεκτρικές συσκευές, σίτες, διπλά τζάμια.",
-   "photos": [
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-9444439.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94442671.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94445159.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94443942.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94447344.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-9444971.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94444084.jpg"
-   ]
-  },
-  {
    "id": 81692,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-135-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα διαμέρισμα στον 2ο όροφο συνολικής επιφάνειας 135 τ.μ.",
-   "date": "2026-12-02T21:22:49",
+   "date": "2026-12-03T21:23:01",
    "purpose": "rent",
    "types": [
     "apartments",
@@ -226,10 +164,72 @@
    ]
   },
   {
+   "id": 81704,
+   "url": "https://www.remax-deltaktima.gr/properties/shop-93-sq-m-for-rent/",
+   "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα ισόγειο κατάστημα συνολικής επιφάνειας 93 τ.μ.",
+   "date": "2026-12-03T21:23:01",
+   "purpose": "rent",
+   "types": [
+    "commercial",
+    "stores"
+   ],
+   "code": "4368-9514",
+   "address": "Κέντρο, Λάρισα, Ν. Λάρισας, 41223",
+   "sqm": "93",
+   "year": "1998",
+   "floor": "Ισόγειο",
+   "bedrooms": "0",
+   "baths": "0",
+   "energy": "Γ",
+   "price": "500 €",
+   "agent": "ΤΕΑΜ Γκουγκούδης",
+   "description": "ΕΝΟΙΚΙΑΖΕΤΑΙ  κατά αποκλειστικότητα   ισόγειο κατάστημα  συνολικής επιφάνειας 93 τ.μ.",
+   "photos": [
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80827245.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80829303.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80821333.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80824331.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80826738.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80829108.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4359-80824514.jpg"
+   ]
+  },
+  {
+   "id": 81684,
+   "url": "https://www.remax-deltaktima.gr/properties/apartment-20-sq-m-for-rent/",
+   "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα διαμέρισμα στον 5ο όροφο συνολικής επιφάνειας 20 τ.μ.",
+   "date": "2026-12-03T21:23:00",
+   "purpose": "rent",
+   "types": [
+    "apartments",
+    "housing"
+   ],
+   "code": "4368-9512",
+   "address": "Κέντρο, Λάρισα, Ν. Λάρισας, 41223",
+   "sqm": "20",
+   "year": "2005",
+   "floor": "5 ος",
+   "bedrooms": "1",
+   "baths": "1",
+   "energy": "Δ",
+   "price": "280 €",
+   "agent": "ΤΕΑΜ Γκουγκούδης",
+   "description": "ΕΝΟΙΚΙΑΖΕΤΑΙ  κατά αποκλειστικότητα   διαμέρισμα  στον 5ο όροφο συνολικής επιφάνειας 20 τ.μ.Αποτελείται από 1 υπνοδωμάτιο,  κουζίνα, μπάνιο.Είναι κατασκευασμένο το 2005 με ενεργειακή κλάση Δ  και διαθέτει θέρμανση ατομική – φυσικό αέριο, θέα σε αστικό τοπίο, κουφώματα συνθετικά, πατώματα από πλακάκι,  ντουλάπες, ανελκυστήρα, A/C, ηλεκτρικές συσκευές, σίτες, διπλά τζάμια.",
+   "photos": [
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-9444439.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94442671.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94445159.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94443942.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94447344.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-9444971.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/11/4351-94444084.jpg"
+   ]
+  },
+  {
    "id": 81184,
    "url": "https://www.remax-deltaktima.gr/properties/studio-18-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα επιπλωμένη γκαρσονιέρα στον 5ο όροφο συνολικής επιφάνειας 18 τ.μ.",
-   "date": "2026-12-02T21:22:40",
+   "date": "2026-12-03T21:22:50",
    "purpose": "sale",
    "types": [
     "studio-apartments",
@@ -257,7 +257,7 @@
    "id": 78676,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-60-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα διαμέρισμα  5ου ορόφου συνολικής επιφάνειας 60 τ.μ.",
-   "date": "2026-12-02T21:22:32",
+   "date": "2026-12-03T21:22:41",
    "purpose": "sale",
    "types": [
     "apartments",
@@ -298,37 +298,10 @@
    ]
   },
   {
-   "id": 80390,
-   "url": "https://www.remax-deltaktima.gr/properties/plot-605-sq-m-for-sale/",
-   "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα οικοδομήσιμο οικόπεδο συνολικής επιφάνειας 2097 τ.μ.\nΥΠΕΥΘΥΝΟΣ ΣΥΝΕΡΓΑΤΗΣ: ΒΑΣΙΛΕΙΟΥ ΜΑΚΡΗ ΑΦΡΟΔΙΤΗ\nE-MAIL: avasileiou@remax-deltaktima.gr",
-   "date": "2026-12-02T21:22:29",
-   "purpose": "sale",
-   "types": [
-    "land",
-    "plots-of-land"
-   ],
-   "code": "4368-9324",
-   "address": "Συκούριο, Νέσσωνας, Ν. Λάρισας, 40006",
-   "sqm": "605",
-   "year": "0",
-   "floor": "Υπόγειο",
-   "bedrooms": "0",
-   "baths": "0",
-   "energy": "Σε εξέλιξη",
-   "price": "25.000 €",
-   "agent": "ΤΕΑΜ Γκουγκούδης",
-   "description": "ΠΩΛΕΙΤΑΙ  κατά αποκλειστικότητα οικοδομήσιμο   οικόπεδο συνολικής επιφάνειας 2097 τ.μ.",
-   "photos": [
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/10/4368-93241953.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/10/4368-93247171.jpg",
-    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/10/4368-93243173.jpg"
-   ]
-  },
-  {
    "id": 81487,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-100-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα διαμέρισμα στον 1ο όροφο συνολικής επιφάνειας 100 τ.μ.",
-   "date": "2026-12-02T21:22:29",
+   "date": "2026-12-03T21:22:39",
    "purpose": "rent",
    "types": [
     "apartments",
@@ -363,10 +336,37 @@
    ]
   },
   {
+   "id": 80390,
+   "url": "https://www.remax-deltaktima.gr/properties/plot-605-sq-m-for-sale/",
+   "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα οικοδομήσιμο οικόπεδο συνολικής επιφάνειας 2097 τ.μ.\nΥΠΕΥΘΥΝΟΣ ΣΥΝΕΡΓΑΤΗΣ: ΒΑΣΙΛΕΙΟΥ ΜΑΚΡΗ ΑΦΡΟΔΙΤΗ\nE-MAIL: avasileiou@remax-deltaktima.gr",
+   "date": "2026-12-03T21:22:38",
+   "purpose": "sale",
+   "types": [
+    "land",
+    "plots-of-land"
+   ],
+   "code": "4368-9324",
+   "address": "Συκούριο, Νέσσωνας, Ν. Λάρισας, 40006",
+   "sqm": "605",
+   "year": "0",
+   "floor": "Υπόγειο",
+   "bedrooms": "0",
+   "baths": "0",
+   "energy": "Σε εξέλιξη",
+   "price": "25.000 €",
+   "agent": "ΤΕΑΜ Γκουγκούδης",
+   "description": "ΠΩΛΕΙΤΑΙ  κατά αποκλειστικότητα οικοδομήσιμο   οικόπεδο συνολικής επιφάνειας 2097 τ.μ.",
+   "photos": [
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/10/4368-93241953.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/10/4368-93247171.jpg",
+    "https://www.remax-deltaktima.gr/wp-content/uploads/2026/10/4368-93243173.jpg"
+   ]
+  },
+  {
    "id": 78914,
    "url": "https://www.remax-deltaktima.gr/properties/shop-117-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα κατάστημα ισόγειο συνολικής επιφάνειας 117 τ.μ.\nΥΠΕΥΘΥΝΟΣ ΣΥΝΕΡΓΑΤΗΣ: ΒΑΣΙΛΕΙΟΥ ΜΑΚΡΗ ΑΦΡΟΔΙΤΗ\nE-MAIL: avasileiou@remax-deltaktima.gr",
-   "date": "2026-12-02T21:22:28",
+   "date": "2026-12-03T21:22:38",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -405,7 +405,7 @@
    "id": 81422,
    "url": "https://www.remax-deltaktima.gr/properties/building-2949-sq-m-for-sale/",
    "title": "Επαγγελματικό κτίριο 2.949 τ.μ. με 74 θέσεις στάθμευσης – Περιφερειακή Λάρισας",
-   "date": "2026-12-02T21:21:01",
+   "date": "2026-12-03T21:22:11",
    "purpose": "sale",
    "types": [
     "commercial",
@@ -450,7 +450,7 @@
    "id": 73979,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-30-sq-m-for-rent-2/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα διαμέρισμα στον 4ο όροφο συνολικής επιφάνειας 30 τ.μ.",
-   "date": "2026-12-02T21:21:00",
+   "date": "2026-12-03T21:22:10",
    "purpose": "rent",
    "types": [
     "apartments",
@@ -479,7 +479,7 @@
    "id": 82926,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-100-sq-m-for-sale-2/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα διαμέρισμα ισόγειο συνολικής επιφάνειας 100 τ.μ",
-   "date": "2026-12-02T21:20:57",
+   "date": "2026-12-03T21:22:06",
    "purpose": "sale",
    "types": [
     "apartments",
@@ -521,7 +521,7 @@
    "id": 80351,
    "url": "https://www.remax-deltaktima.gr/properties/shop-60-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα κατάστημα ισόγειο συνολικής επιφάνειας 60 τ.μ.\nΥΠΕΥΘΥΝΟΣ ΣΥΝΕΡΓΑΤΗΣ: ΒΑΣΙΛΕΙΟΥ ΜΑΚΡΗ ΑΦΡΟΔΙΤΗ\nE-MAIL: avasileiou@remax-deltaktima.gr",
-   "date": "2026-12-02T21:20:52",
+   "date": "2026-12-03T21:21:00",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -551,7 +551,7 @@
    "id": 80358,
    "url": "https://www.remax-deltaktima.gr/properties/shop-100-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα κατάστημα ισόγειο συνολικής επιφάνειας 100 τ.μ.\nΥΠΕΥΘΥΝΟΣ ΣΥΝΕΡΓΑΤΗΣ: ΒΑΣΙΛΕΙΟΥ ΜΑΚΡΗ ΑΦΡΟΔΙΤΗ\nE-MAIL: avasileiou@remax-deltaktima.gr",
-   "date": "2026-12-02T21:20:52",
+   "date": "2026-12-03T21:21:00",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -587,7 +587,7 @@
    "id": 67902,
    "url": "https://www.remax-deltaktima.gr/properties/shop-165-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα ισόγειο κατάστημα – χώρος γραφείων συνολικής επιφάνειας 165 τ.μ.",
-   "date": "2026-12-02T21:20:35",
+   "date": "2026-12-03T21:20:43",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -630,7 +630,7 @@
    "id": 80320,
    "url": "https://www.remax-deltaktima.gr/properties/shop-70-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα κατάστημα υπόγειο συνολικής επιφάνειας 70 τ.μ. \nΥΠΕΥΘΥΝΟΣ ΣΥΝΕΡΓΑΤΗΣ: ΒΑΣΙΛΕΙΟΥ ΜΑΚΡΗ ΑΦΡΟΔΙΤΗ\nE-MAIL: avasileioy@remax-deltaktima.gr",
-   "date": "2026-12-02T21:20:29",
+   "date": "2026-12-03T21:20:35",
    "purpose": "sale",
    "types": [
     "commercial",
@@ -662,7 +662,7 @@
    "id": 66962,
    "url": "https://www.remax-deltaktima.gr/properties/shop-60-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα κατάστημα ισόγειο συνολικής επιφάνειας 60 τ.μ.",
-   "date": "2026-12-02T21:20:23",
+   "date": "2026-12-03T21:20:29",
    "purpose": "sale",
    "types": [
     "commercial",
@@ -691,7 +691,7 @@
    "id": 64739,
    "url": "https://www.remax-deltaktima.gr/properties/plot-1423-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα οικόπεδο συνολικής επιφάνειας 1423 τ.μ.",
-   "date": "2026-12-02T21:20:20",
+   "date": "2026-12-03T21:20:25",
    "purpose": "sale",
    "types": [
     "land",
@@ -718,7 +718,7 @@
    "id": 62821,
    "url": "https://www.remax-deltaktima.gr/properties/shop-71-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα κατάστημα ισόγειο συνολικής επιφάνειας 71 τ.μ.",
-   "date": "2026-12-02T21:20:16",
+   "date": "2026-12-03T21:20:21",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -745,7 +745,7 @@
    "id": 68538,
    "url": "https://www.remax-deltaktima.gr/properties/house-80-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα μονοκατοικία συνολικής επιφάνειας 79.69 τ.μ.",
-   "date": "2026-12-02T21:20:07",
+   "date": "2026-12-03T21:20:10",
    "purpose": "sale",
    "types": [
     "housing",
@@ -794,7 +794,7 @@
    "id": 75408,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-127-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα διαμέρισμα στον 3ο όροφο συνολικής επιφάνειας 127 τ.μ.",
-   "date": "2026-12-02T21:19:00",
+   "date": "2026-12-03T21:20:03",
    "purpose": "sale",
    "types": [
     "apartments",
@@ -839,7 +839,7 @@
    "id": 57598,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-55-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα διαμέρισμα στον 2ο όροφο συνολικής επιφάνειας 55 τ.μ.",
-   "date": "2026-12-02T21:18:57",
+   "date": "2026-12-03T21:18:58",
    "purpose": "rent",
    "types": [
     "apartments",
@@ -877,7 +877,7 @@
    "id": 61937,
    "url": "https://www.remax-deltaktima.gr/properties/business-55-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα επιχείρηση ισόγειο συνολικής επιφάνειας 55 τ.μ. ( Κατάστημα Υποδημάτων )",
-   "date": "2026-12-02T21:18:54",
+   "date": "2026-12-03T21:18:54",
    "purpose": "sale",
    "types": [
     "commercial",
@@ -908,7 +908,7 @@
    "id": 78625,
    "url": "https://www.remax-deltaktima.gr/properties/house-350-sq-m-for-sale-2/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα μονοκατοικία ισόγειο συνολικής επιφάνειας 350 τ.μ",
-   "date": "2026-12-02T21:18:51",
+   "date": "2026-12-03T21:18:50",
    "purpose": "sale",
    "types": [
     "housing",
@@ -956,7 +956,7 @@
    "id": 55084,
    "url": "https://www.remax-deltaktima.gr/properties/shop-58-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα διαμπερές εμπορικό κατάστημα συνολικής επιφάνειας 58 τ.μ.",
-   "date": "2026-12-02T21:18:51",
+   "date": "2026-12-03T21:18:50",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -990,7 +990,7 @@
    "id": 55040,
    "url": "https://www.remax-deltaktima.gr/properties/plot-175-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα οικόπεδο συνολικής επιφάνειας 175 τ.μ.",
-   "date": "2026-12-02T21:18:50",
+   "date": "2026-12-03T21:18:49",
    "purpose": "sale",
    "types": [
     "land",
@@ -1018,7 +1018,7 @@
    "id": 55041,
    "url": "https://www.remax-deltaktima.gr/properties/shop-58-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα διαμπερές εμπορικό κατάστημα συνολικής επιφάνειας 58 τ.μ.",
-   "date": "2026-12-02T21:18:50",
+   "date": "2026-12-03T21:18:49",
    "purpose": "sale",
    "types": [
     "commercial",
@@ -1054,7 +1054,7 @@
    "id": 54912,
    "url": "https://www.remax-deltaktima.gr/properties/apartment-58-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα ανακαινισμένο διαμέρισμα στον 2ο όροφο συνολικής επιφάνειας 58 τ.μ.",
-   "date": "2026-12-02T21:18:49",
+   "date": "2026-12-03T21:18:48",
    "purpose": "sale",
    "types": [
     "apartments",
@@ -1090,7 +1090,7 @@
    "id": 54909,
    "url": "https://www.remax-deltaktima.gr/properties/shop-75-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα κατάστημα ισόγειο συνολικής επιφάνειας 70 τ.μ.",
-   "date": "2026-12-02T21:18:48",
+   "date": "2026-12-03T21:18:47",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -1126,7 +1126,7 @@
    "id": 54911,
    "url": "https://www.remax-deltaktima.gr/properties/building-80-sq-m-for-rent/",
    "title": "ΕΝΟΙΚΙΑΖΕΤΑΙ κατά αποκλειστικότητα κτίριο επαγγελματικό ισόγειο συνολικής επιφάνειας 80 τ.μ.",
-   "date": "2026-12-02T21:18:48",
+   "date": "2026-12-03T21:18:47",
    "purpose": "rent",
    "types": [
     "commercial",
@@ -1156,7 +1156,7 @@
    "id": 54907,
    "url": "https://www.remax-deltaktima.gr/properties/plot-504-sq-m-for-sale/",
    "title": "ΠΩΛΕΙΤΑΙ κατά αποκλειστικότητα οικόπεδο συνολικής επιφάνειας 504 τ.μ.",
-   "date": "2026-12-02T21:18:47",
+   "date": "2026-12-03T21:18:46",
    "purpose": "sale",
    "types": [
     "land",
