@@ -221,7 +221,20 @@
     mImg.alt = `${typeName(cur)} ${cur.sqm} τ.μ.`;
     show(); modal.hidden = false; document.body.style.overflow = 'hidden';
   }
-  function closeModal() { modal.hidden = true; document.body.style.overflow = ''; }
+  function closeModal() {
+    modal.hidden = true; document.body.style.overflow = '';
+    if (/^#k-/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
+  }
+  /* direct link to one listing from social posts: gkougkoudisteam.gr/#k-4368-9585 */
+  function openFromHash() {
+    const m = location.hash.match(/^#k-([0-9]{4}-[0-9]{3,5})$/);
+    if (!m) return;
+    const i = LIST.findIndex(l => l.code === m[1]);
+    const sec = document.getElementById('akinita');
+    if (sec) sec.scrollIntoView();
+    if (i >= 0) openModal(i);
+  }
+  window.addEventListener('hashchange', openFromHash);
   document.getElementById('mClose').onclick = closeModal;
   modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
   document.getElementById('mPrev').onclick = () => { ph = (ph - 1 + cur.photos.length) % cur.photos.length; show(); };
@@ -243,5 +256,6 @@
     const nl = document.getElementById('numListings'); nl.dataset.count = n; nl.textContent = n;
     const up = d.updated ? new Date(d.updated) : null;
     document.getElementById('updated').textContent = up ? up.toLocaleDateString('el-GR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+    openFromHash();
   }).catch(() => { grid.innerHTML = '<p class="grid__empty">Δείτε τα ακίνητα στο remax-deltaktima.gr.</p>'; });
 })();
