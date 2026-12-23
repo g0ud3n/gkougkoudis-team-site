@@ -15,13 +15,15 @@ jobs:
           python-version: "3.12"
       - name: Fetch team listings from remax-deltaktima.gr
         run: python scripts/fetch_listings.py data/listings.json
+      - name: Write listings into index.html (for search engines)
+        run: python scripts/prerender_listings.py
       - name: Commit if changed
         run: |
           git config user.name "listings-bot"
           git config user.email "listings-bot@users.noreply.github.com"
-          git add data/listings.json
-          if git diff --cached --quiet -- data/listings.json; then echo "no change"; exit 0; fi
+          git add data/listings.json index.html
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
           # ignore a change that is only the timestamp
-          if [ "$(git diff --cached --numstat -- data/listings.json | awk '{print $1+$2}')" -le 2 ]; then git reset -q; echo "only timestamp"; exit 0; fi
+          if git diff --cached --quiet -- index.html && [ "$(git diff --cached --numstat -- data/listings.json | awk '{print $1+$2}')" -le 2 ]; then git reset -q; echo "only timestamp"; exit 0; fi
           git commit -m "Update team listings"
           git push
