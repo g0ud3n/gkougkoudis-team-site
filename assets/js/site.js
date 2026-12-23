@@ -95,7 +95,7 @@
   // three.js is decorative and heavy: fetch it after the page has loaded
   function loadRibbons() {
     const s = document.createElement('script');
-    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    s.src = 'assets/vendor/three-r128.min.js';
     s.onload = s.onerror = ribbons;
     document.head.appendChild(s);
   }
