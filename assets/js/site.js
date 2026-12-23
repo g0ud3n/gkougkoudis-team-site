@@ -92,7 +92,28 @@
       renderer.render(scene, camera);
     })();
   }
-  ribbons();
+  // three.js is decorative and heavy: fetch it after the page has loaded
+  function loadRibbons() {
+    const s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    s.onload = s.onerror = ribbons;
+    document.head.appendChild(s);
+  }
+  const whenIdle = () => (window.requestIdleCallback ? requestIdleCallback(loadRibbons, { timeout: 2000 }) : setTimeout(loadRibbons, 200));
+  if (navigator.connection && navigator.connection.saveData) ribbons();
+  else if (document.readyState === 'complete') whenIdle();
+  else window.addEventListener('load', whenIdle);
+
+  /* ---------- feature video: download only when it is about to be seen ---------- */
+  document.querySelectorAll('.feature__video').forEach(v => {
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) { if (!v.paused) v.pause(); return; }
+      const src = v.querySelector('source[data-src]');
+      if (src) { src.src = src.dataset.src; src.removeAttribute('data-src'); v.load(); }
+      v.play().catch(() => {});
+    }, { rootMargin: '300px 0px' });
+    io.observe(v);
+  });
 
   /* ---------- text split + reveals ---------- */
   document.querySelectorAll('.split').forEach(el => {
