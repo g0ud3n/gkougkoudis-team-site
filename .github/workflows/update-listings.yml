@@ -8,8 +8,12 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          # the branch as it is now: a re-run would otherwise use its old commit and fail to push
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -24,4 +28,9 @@ jobs:
           # ignore a change that is only the timestamp
           if [ "$(git diff --cached --numstat -- data/listings.json | awk '{print $1+$2}')" -le 2 ]; then git reset -q; echo "only timestamp"; exit 0; fi
           git commit -m "Update team listings"
-          git push
+          # someone may have pushed while the listings were being fetched
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase
+          done
+          echo "could not push after 3 attempts"; exit 1
