@@ -1,15 +1,30 @@
 #!/usr/bin/env python3
 """Fetch the team's live listings from remax-deltaktima.gr into data/listings.json.
 Source: WordPress REST (author 62 = gkougkoudis team) + each listing page for details."""
-import json, re, html, sys, urllib.request, os, datetime
+import json, re, html, sys, time, urllib.error, urllib.request, os, datetime
 BASE = "https://cdn.remax-deltaktima.gr"
 AUTHOR = 62
 UA = {"User-Agent": "Mozilla/5.0 (team-site-builder)"}
+RETRY_WAITS = (5, 20, 60)  # seconds between attempts
 
-def get(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8", "replace")
+def get(url, parse=str):
+    """Fetch url and return parse(body). The source site sometimes answers with an
+    empty or non-JSON page for a moment, so a bad body is retried like a network error."""
+    for wait in (*RETRY_WAITS, None):
+        body = ""
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                body = r.read().decode("utf-8", "replace")
+            if not body.strip():
+                raise ValueError("empty answer")
+            return parse(body)
+        except (OSError, ValueError) as e:
+            gone = isinstance(e, urllib.error.HTTPError) and e.code in (404, 410)
+            if wait is None or gone:
+                raise
+            print(f"retry in {wait}s: {url}: {e} (starts with {body[:80]!r})", file=sys.stderr)
+            time.sleep(wait)
 
 def text(s):
     s = re.sub(r"<script.*?</script>|<style.*?</style>", "", s, flags=re.S)
@@ -44,14 +59,14 @@ def parse(page_html, rest):
     # description = the paragraph that contains «Υπεύθυνος συνεργάτης», before it
     desc = next((l for l in L if "Υπεύθυνος συνεργάτης" in l), "")
     d["description"] = desc.split("Θέλετε περισσότερες")[0].strip()
-    media = json.loads(get(f"{BASE}/wp-json/wp/v2/media?parent={rest['id']}&per_page=100&_fields=id,source_url"))
+    media = get(f"{BASE}/wp-json/wp/v2/media?parent={rest['id']}&per_page=100&_fields=id,source_url", json.loads)
     feat = rest.get("featured_media")
     media.sort(key=lambda m: (m["id"] != feat, m["id"]))
     d["photos"] = [m["source_url"].replace("cdn.remax-deltaktima.gr", "www.remax-deltaktima.gr") for m in media]
     return d
 
 def main(out):
-    rest = json.loads(get(f"{BASE}/wp-json/wp/v2/properties?author={AUTHOR}&per_page=100"))
+    rest = get(f"{BASE}/wp-json/wp/v2/properties?author={AUTHOR}&per_page=100", json.loads)
     items = []
     for r in rest:
         try:
